@@ -1,7 +1,6 @@
 Team 14 - Powell Puff Gang
 ==================================
-![Team Logo](https://github.com/cse110-sp21-group14/cse110-sp21-group14/blob/main/admin/branding/logo.PNG)
-
+[[/images/logo.PNG | Team Logo]]
 
 
 
