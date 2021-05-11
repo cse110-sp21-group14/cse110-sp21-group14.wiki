@@ -19,3 +19,6 @@ Once everything has passed the tests, then the developers will initiate a pull r
 Our GitHub repo will have yml files to help guide the build process. This will be a guideline to detail the processes that still need to finish for our pipeline. On push, one yml file will check whether the generated JSDocs have been pushed along with the code. It will check with the pusher that ESlint has been run on the code to check style. Jest unit tests will also be run. On pull request, the CI/CD team will manually review the checks that have happened, and approve the merge. On merge, linting, code quality checks, and unit tests will be rerun to ensure that there are no issues. If everything is good, then the CI/CD team will review the code for a final check, and finalize the code.
 
 As of now, we have yet to implement the various parts of the pipeline, like the linting process via ESlint, Jest automated tests, and JSDocs, but that will all be added very soon. As of today (5/9/21), our yml document has echo statements for what should be done, and we will continue implementing our document to reflect our pipeline.
+
+# Video Demonstration
+TODO
