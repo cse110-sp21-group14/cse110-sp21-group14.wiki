@@ -24,7 +24,6 @@ Conversion notes:
 *   Document your name, date of work, and changes in the file header.  
 
 <br/>
-<br/>
 
 ***
 
@@ -89,7 +88,6 @@ w3schools.com/js/js_conventions.asp
         ```  
 
 <br/>
-<br/>
 
 ***
 
@@ -125,7 +123,6 @@ Taken/modified from w3schools.com/html/html5_syntax.asp
             <script src="scripts/script-login.js" type="module"></script>
             ```  
 
-<br/>
 <br/>
 
 ***
