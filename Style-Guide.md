@@ -70,7 +70,7 @@ w3schools.com/js/js_conventions.asp
 
 *   General rules for route functions:
     *   Comments at the top of each routing method.
-        *   Put the full name of destination path after “@desc” (In the example below, even though the URL path is ‘/’, we should write its full name ‘/login’;
+        *   Put the full name of dest path after “@dest” (In the example below, even though the URL path is ‘/’, we should write its full name ‘/login’;
         *   Put the typical route function type after “@route”.
         *   Make a summary of the purpose and capabilities of this function.
     *   For callback function in routing (the second parameter below), always have the format (req, res) => {}
@@ -78,7 +78,7 @@ w3schools.com/js/js_conventions.asp
 
         ```
         /*
-        @desc     /login
+        @dest     /login
         @route    GET
         Display the login page.
         */
