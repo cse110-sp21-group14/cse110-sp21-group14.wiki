@@ -1,6 +1,6 @@
 Team 14 - Powell Puff Gang
 ==================================
-[[images/logo.PNG | Team Logo]]
+[[Media/logo.PNG | Team Logo]]
 
 
 
