@@ -157,6 +157,14 @@
 <dt><a href="#calendar">calendar(el, data)</a></dt>
 <dd><p>Create calendar</p>
 </dd>
+<dt><a href="#fetchEvents">fetchEvents(month, year)</a></dt>
+<dd><p>Fetches events for a specified month and year and calls the calendar 
+function. This function should only called once on page load.</p>
+</dd>
+<dt><a href="#fetchevents">fetchevents(month, year, calendar, element, adjuster)</a></dt>
+<dd><p>Fetches events for a specified month and year. Replaces old calendar with 
+a new calendar. Adjuster is used to view the previous or next month.</p>
+</dd>
 <dt><a href="#changeFont">changeFont(the)</a></dt>
 <dd><p>Changes the font of the app</p>
 </dd>
@@ -4707,10 +4715,39 @@ Create calendar
 
 **Kind**: global function  
 
+| Param | Type | Description |
+| --- | --- | --- |
+| el | <code>Element</code> | html element |
+| data | <code>Event</code> | array of events |
+
+<a name="fetchEvents"></a>
+
+## fetchEvents(month, year)
+Fetches events for a specified month and year and calls the calendar 
+function. This function should only called once on page load.
+
+**Kind**: global function  
+
 | Param | Type |
 | --- | --- |
-| el | <code>Element</code> | 
-| data | <code>Event</code> | 
+| month | <code>\*</code> | 
+| year | <code>\*</code> | 
+
+<a name="fetchevents"></a>
+
+## fetchevents(month, year, calendar, element, adjuster)
+Fetches events for a specified month and year. Replaces old calendar with 
+a new calendar. Adjuster is used to view the previous or next month.
+
+**Kind**: global function  
+
+| Param | Type |
+| --- | --- |
+| month | <code>\*</code> | 
+| year | <code>\*</code> | 
+| calendar | <code>\*</code> | 
+| element | <code>\*</code> | 
+| adjuster | <code>\*</code> | 
 
 <a name="changeFont"></a>
 
